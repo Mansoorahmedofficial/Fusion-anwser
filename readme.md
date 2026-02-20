@@ -17,15 +17,15 @@ The system converts uploaded documents into embeddings, stores them in a vector 
 
 ## 🚀 Features
 
-✅ Upload PDF / documents
-✅ Automatic text chunking & embedding
-✅ Persistent vector storage (ChromaDB)
-✅ Semantic search retrieval
-✅ LLM-powered answers (RAG pipeline)
-✅ Source citation with similarity score
-✅ Modern React UI
-✅ FastAPI REST API
-✅ Local-first (runs fully offline)
+* ✅ Upload PDF / documents
+* ✅ Automatic text chunking & embedding
+* ✅ Persistent vector storage (ChromaDB)
+* ✅ Semantic search retrieval
+* ✅ LLM-powered answers (RAG pipeline)
+* ✅ Source citation with similarity score
+* ✅ Modern React UI
+* ✅ FastAPI REST API
+* ✅ Local-first (runs fully offline)
 
 
 

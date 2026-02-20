@@ -1,0 +1,14 @@
+langchain
+langchain-core 
+langchain-community
+pymupdf
+pypdf
+ipykernel
+sentence-transformers
+faiss-cpu
+chromadb
+langchain-text-splitters
+python-multipart
+pydantic
+fastapi
+pandas
